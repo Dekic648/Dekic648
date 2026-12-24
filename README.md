@@ -36,6 +36,10 @@ Co-author of *Design Thinking* (10 editions) and author of *Stvaraj*, 10 tactics
 
 An argument without a prototype is just noise. So this is where I build in public: research tools, AI agents, learning games and experiments. Most of them started as a question from a real project.
 
+> *The function of the overwhelming majority of your artwork is simply to teach you how to make the small fraction of your artwork that soars.*
+>
+> — David Bayles, *Art & Fear: Observations on the Perils (and Rewards) of Artmaking*
+
 ---
 
 ### 🤖 AI agents
